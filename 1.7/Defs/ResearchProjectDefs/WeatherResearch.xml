@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchTabDef>
+    <defName>PrWh_Weather</defName>
+    <label>Weather</label>
+    <generalTitle>Weather research</generalTitle>
+    <generalDescription>Improve weather prediction, from observing the next change to simulating a long-term forecast.</generalDescription>
+  </ResearchTabDef>
+  <ResearchProjectDef>
+    <defName>PrWh_WeatherPrediction</defName>
+    <label>Weather Prediction</label>
+    <description>Observe patterns in the sky to predict how long the current weather will continue and whether the next weather will be good, neutral, or bad.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>PrWh_Weather</tab>
+    <researchViewX>0</researchViewX>
+    <researchViewY>0</researchViewY>
+    <customUnlockTexts>
+      <li>Show the current weather's remaining duration and a prediction of the next weathertype.</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>PrWh_WeatherForecasting</defName>
+    <label>Weather Forecasting</label>
+    <description>Study weather patterns in detail to identify the next weather, replacing the generic good, neutral, or bad indication with its actual weather.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>PrWh_Weather</tab>
+    <prerequisites>
+      <li>PrWh_WeatherPrediction</li>
+    </prerequisites>
+    <researchViewX>1</researchViewX>
+    <researchViewY>0</researchViewY>
+    <customUnlockTexts>
+      <li>Reveal the next weather in detail.</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>PrWh_WeatherCalculations</defName>
+    <label>Weather Calculations</label>
+    <description>Calculate a detailed weather timeline for the near future. Build a self-powered weather station to enable this forecast on its map.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>PrWh_Weather</tab>
+    <prerequisites>
+      <li>PrWh_WeatherForecasting</li>
+    </prerequisites>
+    <researchViewX>2</researchViewX>
+    <researchViewY>0</researchViewY>
+    <customUnlockTexts>
+      <li>Build a self-powered weather station to show a day scale and a detailed forecast for the near future on its map.</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>PrWh_WeatherSimulations</defName>
+    <label>Weather Simulations</label>
+    <description>Simulate future weather to reveal the full detailed timeline, up to the maximum forecast days. Build an indoor, powered calculation server and a weather station on the same map to enable the full forecast.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>PrWh_Weather</tab>
+    <prerequisites>
+      <li>PrWh_WeatherCalculations</li>
+    </prerequisites>
+    <researchViewX>3</researchViewX>
+    <researchViewY>0</researchViewY>
+    <customUnlockTexts>
+      <li>Build an indoor, powered calculation server to reveal the full weather forecast on a map with a weather station.</li>
+    </customUnlockTexts>
+  </ResearchProjectDef>
+</Defs>

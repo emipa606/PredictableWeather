@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest>
+  <identifier>PredictableWeather</identifier>
+  <version>1.7.1</version>
+  <dependencies />
+  <incompatibleWith />
+  <loadBefore />
+  <loadAfter />
+  <manifestUri>https://raw.githubusercontent.com/emipa606/PredictableWeather/master/About/Manifest.xml</manifestUri>
+  <downloadUri>https://github.com/emipa606/PredictableWeather/releases</downloadUri>
+</Manifest>

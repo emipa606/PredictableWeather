@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Weather Calculations -->
+  <PrWh_WeatherCalculations.label>Weather Calculations</PrWh_WeatherCalculations.label>
+  <!-- EN: Calculate a detailed weather timeline for the near future. Build a self-powered weather station to enable this forecast on its map. -->
+  <PrWh_WeatherCalculations.description>Calculate a detailed weather timeline for the near future. Build a self-powered weather station to enable this forecast on its map.</PrWh_WeatherCalculations.description>
+  <!-- EN: Build a self-powered weather station to show a day scale and a detailed forecast for the near future on its map. -->
+  <PrWh_WeatherCalculations.customUnlockTexts.0>Build a self-powered weather station to show a day scale and a detailed forecast for the near future on its map.</PrWh_WeatherCalculations.customUnlockTexts.0>
+  <!-- EN: Weather Forecasting -->
+  <PrWh_WeatherForecasting.label>Weather Forecasting</PrWh_WeatherForecasting.label>
+  <!-- EN: Study weather patterns in detail to identify the next weather, replacing the generic good, neutral, or bad indication with its actual weather. -->
+  <PrWh_WeatherForecasting.description>Study weather patterns in detail to identify the next weather, replacing the generic good, neutral, or bad indication with its actual weather.</PrWh_WeatherForecasting.description>
+  <!-- EN: Reveal the next weather in detail. -->
+  <PrWh_WeatherForecasting.customUnlockTexts.0>Reveal the next weather in detail.</PrWh_WeatherForecasting.customUnlockTexts.0>
+  <!-- EN: Weather Prediction -->
+  <PrWh_WeatherPrediction.label>Weather Prediction</PrWh_WeatherPrediction.label>
+  <!-- EN: Observe patterns in the sky to predict how long the current weather will continue and whether the next weather will be good, neutral, or bad. -->
+  <PrWh_WeatherPrediction.description>Observe patterns in the sky to predict how long the current weather will continue and whether the next weather will be good, neutral, or bad.</PrWh_WeatherPrediction.description>
+  <!-- EN: Show the current weather's remaining duration and a prediction of the next weathertype. -->
+  <PrWh_WeatherPrediction.customUnlockTexts.0>Show the current weather's remaining duration and a prediction of the next weathertype.</PrWh_WeatherPrediction.customUnlockTexts.0>
+  <!-- EN: Weather Simulations -->
+  <PrWh_WeatherSimulations.label>Weather Simulations</PrWh_WeatherSimulations.label>
+  <!-- EN: Simulate future weather to reveal the full detailed timeline, up to the maximum forecast days. Build an indoor, powered calculation server and a weather station on the same map to enable the full forecast. -->
+  <PrWh_WeatherSimulations.description>Simulate future weather to reveal the full detailed timeline, up to the maximum forecast days. Build an indoor, powered calculation server and a weather station on the same map to enable the full forecast.</PrWh_WeatherSimulations.description>
+  <!-- EN: Build an indoor, powered calculation server to reveal the full weather forecast on a map with a weather station. -->
+  <PrWh_WeatherSimulations.customUnlockTexts.0>Build an indoor, powered calculation server to reveal the full weather forecast on a map with a weather station.</PrWh_WeatherSimulations.customUnlockTexts.0>
+</LanguageData>

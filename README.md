@@ -1,0 +1,42 @@
+# [Predictable Weather]()
+
+![Image](https://img.litet.net/logos/Self-Info.png)
+
+You can now plan for the weather, a bit.
+
+Clicking on the weather readout opens a draggable, resizable weather forecast window. 
+It will show the current weather and, with some research, future weather.
+
+Unlock more information through four projects:
+
+
+-  Weather Prediction (Neolithic): shows how long the current weather will continue and a good, neutral, or bad indication of the next weather.
+-  Weather Forecasting (Medieval): reveals the actual next weather instead of a generic indication.
+-  Weather Calculations (Industrial): unlocks a self-powered weather station that enables a more detailed timeline.
+-  Weather Simulations (Spacer): unlocks a calculation server that reveals the full week forecast.
+
+
+
+The maximum forecast days can be changed in the mod-options.
+
+I made if mostly for myself but hopefully it will be usable for others as well!
+
+If you have any suggestions or issues, please tell me.
+
+![Image](https://img.litet.net/logos/Self-SupportAndDonations.png)
+
+Since modding is just a hobby for me I expect no donations to keep modding. If you still want to show your support you can gift me anything from my [Wishlist](https://store.steampowered.com/wishlist/id/Mlie) or buy me a cup of tea. [![Image](https://img.litet.net/logos/Kofi-Small.png)](https://ko-fi.com/G2G55DDYD)
+
+![Image](https://img.litet.net/logos/Self-ReportingIssues.png)
+
+
+
+-  See if the error persists if you just have this mod and its requirements active.
+-  If not, try adding your other mods until it happens again.
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
+-  For best support, please use the Discord-channel for error-reporting.
+-  Do not report errors by making a discussion-thread, I get no notification of that.
+-  If you have the solution for a problem, please post it to the GitHub repository.
+-  Use [RimSort](https://github.com/RimSort/RimSort/releases/latest) to sort your mods
+
+

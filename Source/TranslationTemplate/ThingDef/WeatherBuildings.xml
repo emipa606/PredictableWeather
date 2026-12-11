@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: calculation server -->
+  <PrWh_CalculationServer.label>calculation server</PrWh_CalculationServer.label>
+  <!-- EN: A compact weather simulation server. It must stand under a roof in an enclosed indoor room and receive 250 W of power. With a weather station on the same map, it enables the full Weather Simulations forecast. Losing power or indoor protection reduces the forecast to the available lower tier. -->
+  <PrWh_CalculationServer.description>A compact weather simulation server. It must stand under a roof in an enclosed indoor room and receive 250 W of power. With a weather station on the same map, it enables the full Weather Simulations forecast. Losing power or indoor protection reduces the forecast to the available lower tier.</PrWh_CalculationServer.description>
+  <!-- EN: weather station -->
+  <PrWh_WeatherStation.label>weather station</PrWh_WeatherStation.label>
+  <!-- EN: A compact, self-powered weather station with a solar panel, rain gauge, and spinning wind sensor. Once built, it enables Weather Calculations on this map. It needs no connection to the colony's power grid. -->
+  <PrWh_WeatherStation.description>A compact, self-powered weather station with a solar panel, rain gauge, and spinning wind sensor. Once built, it enables Weather Calculations on this map. It needs no connection to the colony's power grid.</PrWh_WeatherStation.description>
+</LanguageData>

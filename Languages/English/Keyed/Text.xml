@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PrWh.CurrentModVersion>Installed mod-version: {0}</PrWh.CurrentModVersion>
+  <PrWh.GenericBad>Bad weather</PrWh.GenericBad>
+  <PrWh.GenericNeutral>Neutral weather</PrWh.GenericNeutral>
+  <PrWh.GenericGood>Good weather</PrWh.GenericGood>
+  <PrWh.Duration>Duration: {0}</PrWh.Duration>
+  <PrWh.Remaining>Remaining: {0}</PrWh.Remaining>
+  <PrWh.MaxForecastDays>Maximum forecast days: {0}</PrWh.MaxForecastDays>
+  <PrWh.ResearchHorizon>Weather Calculations reveals one-third of this timeframe with a weather station on the map. Weather Simulations reveals the full timeframe with that station and an indoor, powered calculation server.</PrWh.ResearchHorizon>
+  <PrWh.StationSelfPowered>Self-powered weather station: enables Weather Calculations on this map.</PrWh.StationSelfPowered>
+  <PrWh.ServerNeedsIndoors>Calculation server requires a roof and an enclosed indoor room.</PrWh.ServerNeedsIndoors>
+  <PrWh.ServerNeedsPower>Calculation server is offline: requires power.</PrWh.ServerNeedsPower>
+  <PrWh.ServerOnline>Calculation server is online: enables Weather Simulations with a weather station on this map.</PrWh.ServerOnline>
+  <PrWh.ForecastNeedsStation>Advanced forecasts require a colony weather station on this map.</PrWh.ForecastNeedsStation>
+  <PrWh.ForecastNeedsServer>Full forecasts require an indoor, powered colony calculation server on this map.</PrWh.ForecastNeedsServer>
+</LanguageData>
