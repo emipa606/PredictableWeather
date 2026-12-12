@@ -7,6 +7,7 @@
   <PrWh.GenericGood>Gutes Wetter</PrWh.GenericGood>
   <PrWh.Duration>Dauer: {0}</PrWh.Duration>
   <PrWh.Remaining>Verbleibend: {0}</PrWh.Remaining>
+  <PrWh.ToggleForecast>Wettervorhersage anzeigen</PrWh.ToggleForecast>
   <PrWh.MaxForecastDays>Maximale Anzahl der Vorhersagetage: {0}</PrWh.MaxForecastDays>
   <PrWh.ResearchHorizon>„Weather Calculations“ zeigt ein Drittel dieses Zeitraums mithilfe einer Wetterstation auf der Karte an. „Weather Simulations“ zeigt den gesamten Zeitraum mithilfe dieser Station und eines mit Strom versorgten Berechnungsservers in einem Gebäude an.</PrWh.ResearchHorizon>
   <PrWh.StationSelfPowered>Wetterstation mit eigener Stromversorgung: Aktiviert Wetterberechnungen auf dieser Karte.</PrWh.StationSelfPowered>

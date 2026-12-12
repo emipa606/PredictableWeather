@@ -7,6 +7,7 @@
   <PrWh.GenericGood>Beau temps</PrWh.GenericGood>
   <PrWh.Duration>Durée : {0}</PrWh.Duration>
   <PrWh.Remaining>Il en reste : {0}</PrWh.Remaining>
+  <PrWh.ToggleForecast>Afficher les prévisions météorologiques</PrWh.ToggleForecast>
   <PrWh.MaxForecastDays>Nombre maximal de jours de prévisions : {0}</PrWh.MaxForecastDays>
   <PrWh.ResearchHorizon>La fonction « Calculs météorologiques » affiche un tiers de cette période grâce à une station météo située sur la carte. La fonction « Simulations météorologiques » affiche la période complète à l'aide de cette station et d'un serveur de calcul interne alimenté en électricité.</PrWh.ResearchHorizon>
   <PrWh.StationSelfPowered>Station météo autonome : active les calculs météorologiques sur cette carte.</PrWh.StationSelfPowered>

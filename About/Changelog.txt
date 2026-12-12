@@ -1,5 +1,8 @@
 # Changelog for PredictableWeather
 
+1.7.2 - Fixed better forecast toggle
+
+
 1.7.1 - First publish
 
 

@@ -7,6 +7,7 @@
   <PrWh.GenericGood>晴好天气</PrWh.GenericGood>
   <PrWh.Duration>持续时间：{0}</PrWh.Duration>
   <PrWh.Remaining>剩余：{0}</PrWh.Remaining>
+  <PrWh.ToggleForecast>显示天气预报</PrWh.ToggleForecast>
   <PrWh.MaxForecastDays>最大预报天数：{0}</PrWh.MaxForecastDays>
   <PrWh.ResearchHorizon>“天气计算”功能可在地图上通过气象站显示该时间段的三分之一；“天气模拟”功能则可通过该气象站及一台室内通电的计算服务器显示完整的时间段。</PrWh.ResearchHorizon>
   <PrWh.StationSelfPowered>自供电气象站：启用该地图上的天气计算功能。</PrWh.StationSelfPowered>

@@ -6,6 +6,7 @@
   <PrWh.GenericGood>Good weather</PrWh.GenericGood>
   <PrWh.Duration>Duration: {0}</PrWh.Duration>
   <PrWh.Remaining>Remaining: {0}</PrWh.Remaining>
+  <PrWh.ToggleForecast>Show weather forecast</PrWh.ToggleForecast>
   <PrWh.MaxForecastDays>Maximum forecast days: {0}</PrWh.MaxForecastDays>
   <PrWh.ResearchHorizon>Weather Calculations reveals one-third of this timeframe with a weather station on the map. Weather Simulations reveals the full timeframe with that station and an indoor, powered calculation server.</PrWh.ResearchHorizon>
   <PrWh.StationSelfPowered>Self-powered weather station: enables Weather Calculations on this map.</PrWh.StationSelfPowered>

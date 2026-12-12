@@ -8,7 +8,7 @@ Predictable Weather is a RimWorld mod that aims to provide a more predictable an
 
 - **Predictable Weather Patterns**: This feature allows players to set specific weather patterns that will occur at certain times of the year or day, making it easier to plan and prepare for different weather conditions.
 - **Customizable Weather Settings**: Players can adjust various weather settings such as temperature, precipitation, and wind speed to create the perfect weather scenario for their game.
-- **Weather Forecasting**: Predictable Weather includes a forecasting system that allows players to view upcoming weather conditions and plan their actions accordingly.
+- **Weather Forecasting**: Predictable Weather includes a forecasting system that allows players to view upcoming weather conditions and plan their actions accordingly. The weather icon in the bottom-right map controls toggles the forecast window; clicking the weather readout does not open it.
 
 ### Coding Patterns and Conventions
 

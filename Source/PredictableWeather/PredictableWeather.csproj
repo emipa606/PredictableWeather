@@ -6,10 +6,10 @@
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
     <DebugType>None</DebugType>
     <LangVersion>latest</LangVersion>
-    <FileVersion>1.7.0</FileVersion>
+    <FileVersion>1.7.2</FileVersion>
     <AssemblyVersion>1.7</AssemblyVersion>
     <Product>Predictable Weather</Product>
-    <Copyright>© Mlie 2026 - </Copyright>
+    <Copyright>© Mlie 2026 - MIT License</Copyright>
     <Nullable>warnings</Nullable>
   <GenerateDependencyFile>false</GenerateDependencyFile></PropertyGroup>
   <ItemGroup>
