@@ -22,7 +22,8 @@
 
 You can now plan for the weather, a bit.
 
-Clicking on the weather readout opens a draggable, resizable weather forecast window. 
+Clicking on the weather toggle opens a draggable, resizable weather forecast window. 
+[img]https://img.litet.net/toggle.png[/img]
 It will show the current weather and, with some research, future weather.
 
 Unlock more information through four projects:
@@ -64,5 +65,5 @@ Since modding is just a hobby for me I expect no donations to keep modding. If y
 [/list] 
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3854587272][img]https://img.shields.io/github/v/release/emipa606/PredictableWeather?label=latest%20version&amp;style=plastic&amp;labelColor=0070cd&amp;color=white[/img][/url] | week forecast</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.2</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.3</modVersion>
 </ModMetaData>

@@ -4,7 +4,9 @@
 
 You can now plan for the weather, a bit.
 
-Clicking on the weather readout opens a draggable, resizable weather forecast window. 
+Clicking on the weather toggle opens a draggable, resizable weather forecast window. 
+![Image](https://img.litet.net/toggle.png)
+
 It will show the current weather and, with some research, future weather.
 
 Unlock more information through four projects:
